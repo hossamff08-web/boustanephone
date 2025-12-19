@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>AirPods Pro 2 – Offre Spéciale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0e0e0e;
+      color: #fff;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    header p {
+      color: #ccc;
+      font-size: 18px;
+    }
+    .product {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      margin-top: 40px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 15px;
+    }
+    .details h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+    .details ul {
+      padding-left: 20px;
+      color: #ddd;
+    }
+    .details ul li {
+      margin-bottom: 10px;
+    }
+    .price {
+      margin: 20px 0;
+      font-size: 26px;
+    }
+    .price span {
+      color: #00ff99;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #00ff99;
+      color: #000;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #00cc7a;
+    }
+    .badge {
+      display: inline-block;
+      background: #ff3b3b;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 20px;
+      color: #888;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .product {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>AirPods Pro 2</h1>
+      <p>Son premium • Réduction du bruit • Qualité Apple</p>
+    </header>
+
+    <section class="product">
+      <img src="https://i.imgur.com/8Qf4K0F.png" alt="AirPods Pro 2">
+
+      <div class="details">
+        <div class="badge">Offre limitée</div>
+        <h2>Pourquoi choisir AirPods Pro 2 ?</h2>
+        <ul>
+          <li>🔊 Réduction active du bruit (ANC)</li>
+          <li>🎧 Son clair et puissant</li>
+          <li>🔋 Batterie longue durée</li>
+          <li>📱 Compatible iPhone & Android</li>
+          <li>🚚 Livraison rapide au Maroc</li>
+        </ul>
+
+        <div class="price">
+          Prix : <span>299 DH</span>
+        </div>
+
+        <a class="btn" href="https://wa.me/212600000000?text=Salam%20bghit%20nchri%20AirPods%20Pro%202" target="_blank">
+          Commander via WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 – AirPods Pro 2 | Paiement à la livraison
+    </footer>
+  </div>
+
+</body>
+</html>
